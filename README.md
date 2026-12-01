@@ -2,8 +2,7 @@
 
 ## About the Project
 The **Faculty Workload Distribution Planner** is a console-based C++ application that helps distribute courses among 5 faculty members based on their expertise and available weekly working hours.
-
-The program checks the faculty member's expertise before assigning a course and ensures that their total weekly workload does not exceed the maximum limit of 16 hours.
+The program checks the faculty member's expertise before assigning a course and ensures that their total weekly workload does not exceed the maximum limit of 16 hours
 
 ## Objectives
 - To distribute courses among faculty members.
